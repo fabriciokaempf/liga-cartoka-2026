@@ -804,30 +804,30 @@
   "rodada": 37,
   "aoVivo": true,
   "rotulo": "Rodada 37 · andamento",
-  "titulo": "Terceiro jogo real fecha e o Cartola da rodada 37 continua sem soltar um ponto",
+  "titulo": "Quarto jogo real fecha, Sampa dispara nos parciais sem nem ter entrado em campo e a rodada 37 segue no aquecimento",
   "blocos": [
    {
     "icone": "⚽",
-    "titulo": "Mais um jogo real decidido, painel do Cartola ainda mudo",
-    "texto": "A rodada 37 somou mais um resultado real: o Fluminense perdeu para o Cruzeiro por 0 a 1 em casa, duelo que na Cartoka é Gaudérios FC contra Império da Caipira. Antes dele já tinham fechado a Chapecoense 3 a 0 no Palmeiras (Alemonstro FBPA contra Urachfc) e o São Paulo 3 a 1 no Remo (Corticeira's Farm FC contra Resina Club). São três confrontos reais no bolso, mas o painel do Cartola segue zerado para os 20 times, sem ponto creditado pra ninguém ainda."
+    "titulo": "Quarto jogo real decidido",
+    "texto": "A rodada 37 ganhou mais um resultado real: o Botafogo perdeu para o Bahia por 1 a 2, duelo que na Cartoka é Parizi 01 contra Esporte Clube Barão. Com esse, já são quatro confrontos com jogo real fechado, somando o Alemonstro FBPA 3 a 0 no Urachfc (Chapecoense x Palmeiras), o Corticeira's Farm FC 3 a 1 no Resina Club (São Paulo x Remo) e o Gaudérios FC levando 0 a 1 do Império da Caipira (Fluminense x Cruzeiro). Faltam seis confrontos pra bola rolar."
    },
    {
-    "icone": "👑",
-    "titulo": "Duelo de cabeça ainda intacto",
-    "texto": "O prato principal da rodada nem começou: o líder isolado Madalena Club, com 37 pontos, ainda vai visitar o HORST BRAUN. Logo atrás, o vice Kaempfs F.C., com 35, recebe o pietro filho, quarto colocado com 32, de olho em esticar a diferença lá na frente."
+    "icone": "🚀",
+    "titulo": "Sampa dispara nos parciais sem ter jogado o próprio confronto",
+    "texto": "Quem lidera a pontuação parcial da rodada é o SampaMissiones FC, com 24,5 pontos, bem na frente do Urachfc, vice da parcial com 14,4. O detalhe é que o confronto do Sampa contra o Baade FC nem começou: no Cartola quem pontua é o atleta escalado, não o confronto da Cartoka, então o time já embolsou pontos de jogadores de outros clubes que entraram em campo antes. Se mantiver esse ritmo, o Sampa sai do meio da tabela rindo."
    },
    {
-    "icone": "🆘",
-    "titulo": "Lanterna e meio de tabela também esperam a bola rolar",
-    "texto": "O VIERTRICOLOR, 19º colocado com 18 pontos, ainda tenta a fuga contra o Brocador do Bonja, que sonha alto na nona posição com 26. E o Baade FC, terceiro colocado com 33, visita o SampaMissiones FC, sétimo com 28, num confronto que pode embaralhar o meio da tabela assim que o apito soar."
+    "icone": "🤏",
+    "titulo": "Corticeira's e Resina seguem coladinhos mesmo com o jogo real decidido",
+    "texto": "O duelo mais apertado do momento é Corticeira's Farm FC contra Resina Club, 4,3 a 6,6 nos parciais, diferença de só 2,3 pontos. O jogo real já fechou 3 a 1 pro São Paulo, mas no Cartola a decisão ainda está em aberto e qualquer escalação pode definir o resultado até o fim."
    },
    {
     "icone": "🔮",
-    "titulo": "Palpite do Zé",
-    "texto": "Com sete confrontos ainda sem começar e zero ponto distribuído, essa rodada 37 continua na fase de aquecimento. Guarda esse textinho que a paisagem muda rápido assim que o resto da galera entrar em campo."
+    "titulo": "Painel ainda cheio de time zerado, duelo de cabeça intacto",
+    "texto": "Nove times seguem zerados na rodada: Alemonstro FBPA, Gaudérios FC, Império da Caipira, Berwinha FC, Kaempfs F.C., Mandrackefc, Kidiabense FC, Esporte Clube Barão e o líder isolado Madalena Club. Não é vexame nem crise, é só a turma de atletas que ainda não entrou em campo. O duelo de cabeça entre o Madalena e o HORST BRAUN, e o vice Kaempfs F.C. contra o pietro filho, continuam parados no 0 a 0 dos parciais. Com seis jogos reais ainda por vir, é cedo pra tirar conclusão: parcial é parcial, pode virar liga de ponta a cabeça até o apito final."
    }
   ],
-  "geradaEm": "2026-11-28T00:25:09Z",
-  "estado": { "mercado": 1, "jogosIniciados": 3, "assinaturaParciais": "sem-parciais" }
+  "geradaEm": "2026-11-29T04:25:23Z",
+  "estado": { "mercado": 2, "jogosIniciados": 4, "assinaturaParciais": "1067774:5.9|13912942:0.0|15282074:7.4|17382079:7.3|25278938:4.3|26079439:0.0|27772103:0.0|2963331:24.5|309735:14.4|3250219:2.3|3419812:4.3|423154:0.0|47572160:0.0|47653263:0.0|487118:0.0|49288650:6.6|4997197:4.3|6742039:2.3|753775:0.0|90277:0.0" }
  }
 ]
