@@ -804,30 +804,30 @@
   "rodada": 37,
   "aoVivo": true,
   "rotulo": "Rodada 37 · andamento",
-  "titulo": "Quarto jogo real fecha, Sampa dispara nos parciais sem nem ter entrado em campo e a rodada 37 segue no aquecimento",
+  "titulo": "Sampa não para de crescer, Corticeira's e Resina quase se confundem no parcial e a rodada 37 chega na metade do caminho",
   "blocos": [
    {
     "icone": "⚽",
-    "titulo": "Quarto jogo real decidido",
-    "texto": "A rodada 37 ganhou mais um resultado real: o Botafogo perdeu para o Bahia por 1 a 2, duelo que na Cartoka é Parizi 01 contra Esporte Clube Barão. Com esse, já são quatro confrontos com jogo real fechado, somando o Alemonstro FBPA 3 a 0 no Urachfc (Chapecoense x Palmeiras), o Corticeira's Farm FC 3 a 1 no Resina Club (São Paulo x Remo) e o Gaudérios FC levando 0 a 1 do Império da Caipira (Fluminense x Cruzeiro). Faltam seis confrontos pra bola rolar."
+    "titulo": "Mais dois jogos reais no bolso",
+    "texto": "A rodada 37 avançou mais um pouco: fecharam os jogos reais de Tricolor Lvfc 1 a 1 com Berwinha FC (Coritiba e Flamengo) e SampaMissiones FC 1 a 1 com Baade FC (Vitória e Santos). Com isso já são seis dos dez confrontos com bola rolada de verdade, e faltam só quatro pra fechar o quadro: Mandrackefc x Kidiabense FC, Kaempfs F.C. x pietro filho, HORST BRAUN x Madalena Club e VIERTRICOLOR x Brocador do Bonja."
    },
    {
     "icone": "🚀",
-    "titulo": "Sampa dispara nos parciais sem ter jogado o próprio confronto",
-    "texto": "Quem lidera a pontuação parcial da rodada é o SampaMissiones FC, com 24,5 pontos, bem na frente do Urachfc, vice da parcial com 14,4. O detalhe é que o confronto do Sampa contra o Baade FC nem começou: no Cartola quem pontua é o atleta escalado, não o confronto da Cartoka, então o time já embolsou pontos de jogadores de outros clubes que entraram em campo antes. Se mantiver esse ritmo, o Sampa sai do meio da tabela rindo."
+    "titulo": "Sampa não dá sinal de cansaço",
+    "texto": "Eu avisei na atualização anterior que o SampaMissiones FC tinha disparado nos parciais sem nem ter encarado o próprio confronto, e o time só cresceu desde então: saiu de 24,5 pontos pra 42,55, de longe a maior pontuação da rodada até agora. O Baade FC, adversário direto, segue vivo mas bem atrás, com 27,72. Se mantiver esse ritmo, o Sampa sai do meio da tabela com um baile."
+   },
+   {
+    "icone": "😴",
+    "titulo": "Tricolor murcha mesmo com o jogo real já decidido",
+    "texto": "Enquanto o Berwinha FC aproveitou bem o 1 a 1 em campo e já soma 27,57 pontos no Cartola, o Tricolor Lvfc fechou o próprio confronto com meros 2,3 pontos, a pior marca entre quem já teve o jogo real encerrado. Não é azar nem departamento médico: é escalação que simplesmente não entrou em campo pontuando."
    },
    {
     "icone": "🤏",
-    "titulo": "Corticeira's e Resina seguem coladinhos mesmo com o jogo real decidido",
-    "texto": "O duelo mais apertado do momento é Corticeira's Farm FC contra Resina Club, 4,3 a 6,6 nos parciais, diferença de só 2,3 pontos. O jogo real já fechou 3 a 1 pro São Paulo, mas no Cartola a decisão ainda está em aberto e qualquer escalação pode definir o resultado até o fim."
-   },
-   {
-    "icone": "🔮",
-    "titulo": "Painel ainda cheio de time zerado, duelo de cabeça intacto",
-    "texto": "Nove times seguem zerados na rodada: Alemonstro FBPA, Gaudérios FC, Império da Caipira, Berwinha FC, Kaempfs F.C., Mandrackefc, Kidiabense FC, Esporte Clube Barão e o líder isolado Madalena Club. Não é vexame nem crise, é só a turma de atletas que ainda não entrou em campo. O duelo de cabeça entre o Madalena e o HORST BRAUN, e o vice Kaempfs F.C. contra o pietro filho, continuam parados no 0 a 0 dos parciais. Com seis jogos reais ainda por vir, é cedo pra tirar conclusão: parcial é parcial, pode virar liga de ponta a cabeça até o apito final."
+    "titulo": "Treta na casa dos 31 e os grandes ainda esperando a vez",
+    "texto": "O duelo mais apertado do momento ficou ainda mais curto desde a última atualização: Corticeira's Farm FC e Resina Club, que estavam separados por 2,3 pontos, agora brigam por uma diferença de só 0,30 (31,37 a 31,07). Enquanto isso, o líder isolado Madalena Club nem começou o próprio jogo real e já está na frente do HORST BRAUN por 27,57 a 7,4, e o vice Kaempfs F.C. também segue esperando a bola rolar contra o pietro filho, que está na frente nos parciais por 36,68 a 31,87."
    }
   ],
-  "geradaEm": "2026-11-29T04:25:23Z",
-  "estado": { "mercado": 2, "jogosIniciados": 4, "assinaturaParciais": "1067774:5.9|13912942:0.0|15282074:7.4|17382079:7.3|25278938:4.3|26079439:0.0|27772103:0.0|2963331:24.5|309735:14.4|3250219:2.3|3419812:4.3|423154:0.0|47572160:0.0|47653263:0.0|487118:0.0|49288650:6.6|4997197:4.3|6742039:2.3|753775:0.0|90277:0.0" }
+  "geradaEm": "2026-11-29T20:16:00Z",
+  "estado": { "mercado": 2, "jogosIniciados": 6, "assinaturaParciais": "1067774:11.9|13912942:25.1|15282074:7.4|17382079:36.7|25278938:27.1|26079439:28.3|27772103:18.3|2963331:42.5|309735:32.7|3250219:31.3|3419812:31.4|423154:27.6|47572160:27.6|47653263:15.5|487118:31.9|49288650:31.1|4997197:27.7|6742039:2.3|753775:30.8|90277:23.4" }
  }
 ]
