@@ -804,30 +804,30 @@
   "rodada": 37,
   "aoVivo": true,
   "rotulo": "Rodada 37 · andamento",
-  "titulo": "Sampa não para de crescer, Corticeira's e Resina quase se confundem no parcial e a rodada 37 chega na metade do caminho",
+  "titulo": "Os parciais explodem na rodada 37: Kaempfs e Brocador disparam sem nem ter entrado em campo, e o Tricolor segue zerado",
   "blocos": [
    {
     "icone": "⚽",
-    "titulo": "Mais dois jogos reais no bolso",
-    "texto": "A rodada 37 avançou mais um pouco: fecharam os jogos reais de Tricolor Lvfc 1 a 1 com Berwinha FC (Coritiba e Flamengo) e SampaMissiones FC 1 a 1 com Baade FC (Vitória e Santos). Com isso já são seis dos dez confrontos com bola rolada de verdade, e faltam só quatro pra fechar o quadro: Mandrackefc x Kidiabense FC, Kaempfs F.C. x pietro filho, HORST BRAUN x Madalena Club e VIERTRICOLOR x Brocador do Bonja."
+    "titulo": "Seis jogos no bolso, quatro pela frente",
+    "texto": "A rodada 37 continua com seis dos dez confrontos já com o jogo real encerrado: Alemonstro FBPA 3 a 0 no Urachfc, Corticeira's Farm FC 3 a 1 no Resina Club, Gaudérios FC 0 a 1 pro Império da Caipira, Parizi 01 1 a 2 pro Esporte Clube Barão, Tricolor Lvfc 2 a 2 com Berwinha FC e SampaMissiones FC 2 a 3 pro Baade FC. Ainda faltam Mandrackefc x Kidiabense FC, Kaempfs F.C. x pietro filho, HORST BRAUN x Madalena Club e VIERTRICOLOR x Brocador do Bonja, mas é bom lembrar: no Cartola quem pontua é o escalado, não o time da casa que venceu no campo."
    },
    {
     "icone": "🚀",
-    "titulo": "Sampa não dá sinal de cansaço",
-    "texto": "Eu avisei na atualização anterior que o SampaMissiones FC tinha disparado nos parciais sem nem ter encarado o próprio confronto, e o time só cresceu desde então: saiu de 24,5 pontos pra 42,55, de longe a maior pontuação da rodada até agora. O Baade FC, adversário direto, segue vivo mas bem atrás, com 27,72. Se mantiver esse ritmo, o Sampa sai do meio da tabela com um baile."
-   },
-   {
-    "icone": "😴",
-    "titulo": "Tricolor murcha mesmo com o jogo real já decidido",
-    "texto": "Enquanto o Berwinha FC aproveitou bem o 1 a 1 em campo e já soma 27,57 pontos no Cartola, o Tricolor Lvfc fechou o próprio confronto com meros 2,3 pontos, a pior marca entre quem já teve o jogo real encerrado. Não é azar nem departamento médico: é escalação que simplesmente não entrou em campo pontuando."
+    "titulo": "Kaempfs e Brocador disparam mesmo sem jogo real",
+    "texto": "A dupla que ainda nem viu o próprio confronto começar é quem lidera a artilharia parcial da rodada: Kaempfs F.C. foi a 83,6 pontos contra pietro filho (70,1), e Brocador do Bonja saltou pra 81,4 contra o VIERTRICOLOR (29,8). Resina Club também engordou bastante e chegou a 79,1, mesmo depois de perder o próprio jogo real por 3 a 1 pro Corticeira's Farm FC, que fechou com 72,7. Prova de que escalação boa não liga pra placar de clube."
    },
    {
     "icone": "🤏",
-    "titulo": "Treta na casa dos 31 e os grandes ainda esperando a vez",
-    "texto": "O duelo mais apertado do momento ficou ainda mais curto desde a última atualização: Corticeira's Farm FC e Resina Club, que estavam separados por 2,3 pontos, agora brigam por uma diferença de só 0,30 (31,37 a 31,07). Enquanto isso, o líder isolado Madalena Club nem começou o próprio jogo real e já está na frente do HORST BRAUN por 27,57 a 7,4, e o vice Kaempfs F.C. também segue esperando a bola rolar contra o pietro filho, que está na frente nos parciais por 36,68 a 31,87."
+    "titulo": "Sampa e Baade seguem o duelo mais apertado",
+    "texto": "O confronto mais curto do momento é SampaMissiones FC contra Baade FC, só 3,2 pontos de diferença (63,5 a 60,3), mesmo com o jogo real dos dois já definido (2 a 3 pro Baade). Logo atrás, Alemonstro FBPA segue na frente do Urachfc por 62,2 a 54,5, outro duelo que ainda pode virar antes do mercado fechar de vez."
+   },
+   {
+    "icone": "😴",
+    "titulo": "Tricolor permanece zerado, e o Horst só espera a bola rolar",
+    "texto": "O Tricolor Lvfc segue cravado em 2,3 pontos desde a última atualização, mesmo com o próprio jogo real já encerrado em 2 a 2 com o Berwinha FC, que disparou pra 66,1. É a pior marca de quem já tem confronto fechado: escalação que simplesmente não entrou em campo pontuando. Já o HORST BRAUN está parado nos mesmos 7,4 pontos de antes, mas o motivo aqui é outro: o jogo dele contra o Madalena Club nem começou."
    }
   ],
-  "geradaEm": "2026-11-29T20:16:00Z",
-  "estado": { "mercado": 2, "jogosIniciados": 6, "assinaturaParciais": "1067774:11.9|13912942:25.1|15282074:7.4|17382079:36.7|25278938:27.1|26079439:28.3|27772103:18.3|2963331:42.5|309735:32.7|3250219:31.3|3419812:31.4|423154:27.6|47572160:27.6|47653263:15.5|487118:31.9|49288650:31.1|4997197:27.7|6742039:2.3|753775:30.8|90277:23.4" }
+  "geradaEm": "2026-11-30T00:24:15Z",
+  "estado": { "mercado": 2, "jogosIniciados": 6, "assinaturaParciais": "1067774:29.8|13912942:56.6|15282074:7.4|17382079:70.1|25278938:66.1|26079439:62.2|27772103:40.1|2963331:63.5|309735:54.5|3250219:81.4|3419812:72.7|423154:66.1|47572160:62.0|47653263:49.3|487118:83.6|49288650:79.1|4997197:60.3|6742039:2.3|753775:67.6|90277:46.8" }
  }
 ]
