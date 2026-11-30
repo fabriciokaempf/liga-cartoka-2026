@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T02:07:20.082Z",
+  "geradoEm": "2026-11-30T11:08:40.461Z",
   "temporada": 2026,
   "liga": {
     "nome": "Liga Cartoka de pontos corridos 2026",
@@ -14,11 +14,11 @@
       "semPremioSePendente": true
     },
     "premios": [
-      710,
-      520,
-      285,
-      190,
-      95
+      750,
+      550,
+      300,
+      200,
+      100
     ],
     "pontosVitoria": 3,
     "pontosEmpate": 1,
@@ -172,7 +172,7 @@
       "nome": "SampaMissiones FC",
       "nomeCartola": "Marcos Vinicius",
       "escudoTime": "https://s2-cartola.glbimg.com/uATxmtng1gNMSslnterC12VNqZQ=/https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/cartola_svg_224/escudo/a0/52/42/00e5286303-b2aa-4e8a-99ca-e0bbaac418a020240409135242",
-      "pago": false,
+      "pago": true,
       "pagoEmRodada": null,
       "clube": {
         "id": 287,
@@ -2122,7 +2122,7 @@
   },
   "parciais": {
     "rodada": 37,
-    "atualizadoEm": "2026-11-30T02:07:20.076Z",
+    "atualizadoEm": "2026-11-30T11:08:40.458Z",
     "porTime": {
       "90277": 67.86,
       "309735": 75.51,
