@@ -804,30 +804,30 @@
   "rodada": 37,
   "aoVivo": true,
   "rotulo": "Rodada 37 · andamento",
-  "titulo": "Os parciais explodem na rodada 37: Kaempfs e Brocador disparam sem nem ter entrado em campo, e o Tricolor segue zerado",
+  "titulo": "RETA FINAL da rodada 37: Madalena dispara pra 40, Kaempfs e Baade empatam nos pontos e o Tricolor leva a degola da rodada",
   "blocos": [
    {
-    "icone": "⚽",
-    "titulo": "Seis jogos no bolso, quatro pela frente",
-    "texto": "A rodada 37 continua com seis dos dez confrontos já com o jogo real encerrado: Alemonstro FBPA 3 a 0 no Urachfc, Corticeira's Farm FC 3 a 1 no Resina Club, Gaudérios FC 0 a 1 pro Império da Caipira, Parizi 01 1 a 2 pro Esporte Clube Barão, Tricolor Lvfc 2 a 2 com Berwinha FC e SampaMissiones FC 2 a 3 pro Baade FC. Ainda faltam Mandrackefc x Kidiabense FC, Kaempfs F.C. x pietro filho, HORST BRAUN x Madalena Club e VIERTRICOLOR x Brocador do Bonja, mas é bom lembrar: no Cartola quem pontua é o escalado, não o time da casa que venceu no campo."
+    "icone": "🏁",
+    "titulo": "Dez jogos no bolso, mercado ainda de olho aberto",
+    "texto": "Os dez confrontos da rodada 37 já têm o jogo real encerrado, mas aqui quem decide é o escalado, não o placar do campo. Então vale repetir o aviso de sempre: pontuação parcial é retrato do momento, não sentença, e ainda pode virar até o mercado fechar de vez pra valer."
    },
    {
-    "icone": "🚀",
-    "titulo": "Kaempfs e Brocador disparam mesmo sem jogo real",
-    "texto": "A dupla que ainda nem viu o próprio confronto começar é quem lidera a artilharia parcial da rodada: Kaempfs F.C. foi a 83,6 pontos contra pietro filho (70,1), e Brocador do Bonja saltou pra 81,4 contra o VIERTRICOLOR (29,8). Resina Club também engordou bastante e chegou a 79,1, mesmo depois de perder o próprio jogo real por 3 a 1 pro Corticeira's Farm FC, que fechou com 72,7. Prova de que escalação boa não liga pra placar de clube."
+    "icone": "👑",
+    "titulo": "Madalena abre vantagem, Kaempfs e Baade empatam nos pontos",
+    "texto": "Se a rodada travasse agora, o líder Madalena Club cravaria 92,4 pontos contra o HORST BRAUN e chegaria a 40 na tabela, abrindo 4 de vantagem lá na frente. Atrás, o vice Kaempfs F.C. só empataria com o pietro filho, 91,0 a 92,1, diferença de 1,1 dentro da regra do empate, e somaria 36. O Baade FC também bateria o SampaMissiones FC e iria aos mesmos 36, empate técnico que só se resolve no desempate de PG do turno, favorável ao Kaempfs."
    },
    {
-    "icone": "🤏",
-    "titulo": "Sampa e Baade seguem o duelo mais apertado",
-    "texto": "O confronto mais curto do momento é SampaMissiones FC contra Baade FC, só 3,2 pontos de diferença (63,5 a 60,3), mesmo com o jogo real dos dois já definido (2 a 3 pro Baade). Logo atrás, Alemonstro FBPA segue na frente do Urachfc por 62,2 a 54,5, outro duelo que ainda pode virar antes do mercado fechar de vez."
+    "icone": "😱",
+    "titulo": "Império sobe, Tricolor e HORST BRAUN sofrem feio nos pontos",
+    "texto": "O Império da Caipira está liquidando o Gaudérios FC por 93,9 a 67,9 e, se isso se confirmar, sobe pro quinto lugar da tabela. Do outro lado, o Tricolor Lvfc empatou o próprio jogo real em 2 a 2 com o Berwinha FC, mas nos pontos é outra história: 25,4 a 116,3, a maior degola da rodada. O HORST BRAUN venceu o jogo real por 1 a 0 contra o Madalena, só que no Cartola é atropelado, 7,4 a 92,4, prova de que escalação boa não combina com o resultado do campo."
    },
    {
-    "icone": "😴",
-    "titulo": "Tricolor permanece zerado, e o Horst só espera a bola rolar",
-    "texto": "O Tricolor Lvfc segue cravado em 2,3 pontos desde a última atualização, mesmo com o próprio jogo real já encerrado em 2 a 2 com o Berwinha FC, que disparou pra 66,1. É a pior marca de quem já tem confronto fechado: escalação que simplesmente não entrou em campo pontuando. Já o HORST BRAUN está parado nos mesmos 7,4 pontos de antes, mas o motivo aqui é outro: o jogo dele contra o Madalena Club nem começou."
+    "icone": "🔮",
+    "titulo": "Ainda dá tempo de virar",
+    "texto": "Com os dez jogos reais encerrados, o que resta é a escalação terminar de pontuar: zagueiro que ainda entra em campo pode virar esse quadro de ponta a ponta antes do fechamento. O Zé não sai da transmissão até o mercado fechar de vez."
    }
   ],
-  "geradaEm": "2026-11-30T00:24:15Z",
-  "estado": { "mercado": 2, "jogosIniciados": 6, "assinaturaParciais": "1067774:29.8|13912942:56.6|15282074:7.4|17382079:70.1|25278938:66.1|26079439:62.2|27772103:40.1|2963331:63.5|309735:54.5|3250219:81.4|3419812:72.7|423154:66.1|47572160:62.0|47653263:49.3|487118:83.6|49288650:79.1|4997197:60.3|6742039:2.3|753775:67.6|90277:46.8" }
+  "geradaEm": "2026-11-30T02:10:00Z",
+  "estado": {"mercado":2,"jogosIniciados":10,"assinaturaParciais":"1067774:78.2|13912942:76.9|15282074:7.4|17382079:92.1|25278938:89.5|26079439:86.3|27772103:71.8|2963331:68.5|309735:75.5|3250219:88.8|3419812:123.1|423154:116.3|47572160:92.4|47653263:94.8|487118:91.0|49288650:88.6|4997197:86.6|6742039:25.4|753775:93.9|90277:67.9"}
  }
 ]
