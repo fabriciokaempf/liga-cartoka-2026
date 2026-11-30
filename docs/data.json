@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T11:08:40.461Z",
+  "geradoEm": "2026-11-30T22:05:58.245Z",
   "temporada": 2026,
   "liga": {
     "nome": "Liga Cartoka de pontos corridos 2026",
@@ -26,11 +26,11 @@
   },
   "rodadaInicial": 20,
   "rodadaFinal": 38,
-  "rodadaAtual": 37,
-  "statusMercado": 2,
+  "rodadaAtual": 38,
+  "statusMercado": 1,
   "bolaRolando": false,
   "gameOver": false,
-  "ultimaRodadaFechada": 36,
+  "ultimaRodadaFechada": 37,
   "jogadores": [
     {
       "timeId": 13912942,
@@ -333,1819 +333,8 @@
       }
     }
   ],
-  "escalacoes": {
-    "rodada": 37,
-    "times": {
-      "90277": {
-        "titulares": [
-          {
-            "id": 72018,
-            "posicaoId": 1,
-            "clubeId": 280
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 113113,
-            "posicaoId": 2,
-            "clubeId": 293
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 90031,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 97145,
-            "posicaoId": 4,
-            "clubeId": 284
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 105563,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 94968,
-            "posicaoId": 2,
-            "clubeId": 280
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          }
-        ],
-        "reservas": [
-          {
-            "id": 97900,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 73992,
-            "posicaoId": 2,
-            "clubeId": 277
-          },
-          {
-            "id": 123101,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 90703,
-            "posicaoId": 4,
-            "clubeId": 287
-          },
-          {
-            "id": 72294,
-            "posicaoId": 1,
-            "clubeId": 282
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 123101
-      },
-      "309735": {
-        "titulares": [
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 124552,
-            "posicaoId": 4,
-            "clubeId": 267
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 127871,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 105563,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 125926,
-            "posicaoId": 4,
-            "clubeId": 293
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 87342,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 91706,
-            "posicaoId": 2,
-            "clubeId": 284
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          }
-        ],
-        "reservas": [
-          {
-            "id": 88393,
-            "posicaoId": 2,
-            "clubeId": 262
-          },
-          {
-            "id": 78478,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 87008,
-            "posicaoId": 1,
-            "clubeId": 267
-          },
-          {
-            "id": 123445,
-            "posicaoId": 3,
-            "clubeId": 293
-          },
-          {
-            "id": 83257,
-            "posicaoId": 5,
-            "clubeId": 277
-          }
-        ],
-        "capitaoId": 105563,
-        "reservaLuxoId": 83257
-      },
-      "423154": {
-        "titulares": [
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 99552,
-            "posicaoId": 1,
-            "clubeId": 262
-          },
-          {
-            "id": 83528,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 100842,
-            "posicaoId": 3,
-            "clubeId": 282
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          }
-        ],
-        "reservas": [
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 106202,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 96870,
-            "posicaoId": 2,
-            "clubeId": 262
-          },
-          {
-            "id": 97810,
-            "posicaoId": 5,
-            "clubeId": 287
-          },
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          }
-        ],
-        "capitaoId": 130209,
-        "reservaLuxoId": 97810
-      },
-      "487118": {
-        "titulares": [
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 99552,
-            "posicaoId": 1,
-            "clubeId": 262
-          },
-          {
-            "id": 107554,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          }
-        ],
-        "reservas": [
-          {
-            "id": 97900,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 103183,
-            "posicaoId": 1,
-            "clubeId": 262
-          },
-          {
-            "id": 106822,
-            "posicaoId": 4,
-            "clubeId": 265
-          },
-          {
-            "id": 78850,
-            "posicaoId": 2,
-            "clubeId": 2305
-          },
-          {
-            "id": 98909,
-            "posicaoId": 5,
-            "clubeId": 282
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 98909
-      },
-      "753775": {
-        "titulares": [
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 37656,
-            "posicaoId": 1,
-            "clubeId": 266
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          }
-        ],
-        "reservas": [
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 98909,
-            "posicaoId": 5,
-            "clubeId": 282
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 103183,
-            "posicaoId": 1,
-            "clubeId": 262
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 98909
-      },
-      "1067774": {
-        "titulares": [
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 97900,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 101727,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 84042,
-            "posicaoId": 5,
-            "clubeId": 263
-          },
-          {
-            "id": 86787,
-            "posicaoId": 6,
-            "clubeId": 264
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 107231,
-            "posicaoId": 4,
-            "clubeId": 263
-          },
-          {
-            "id": 101960,
-            "posicaoId": 5,
-            "clubeId": 285
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 117632,
-            "posicaoId": 4,
-            "clubeId": 264
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          }
-        ],
-        "reservas": [
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 101574,
-            "posicaoId": 1,
-            "clubeId": 264
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 103967,
-            "posicaoId": 5,
-            "clubeId": 2305
-          },
-          {
-            "id": 117910,
-            "posicaoId": 4,
-            "clubeId": 264
-          }
-        ],
-        "capitaoId": 118844,
-        "reservaLuxoId": 117910
-      },
-      "2963331": {
-        "titulares": [
-          {
-            "id": 107989,
-            "posicaoId": 5,
-            "clubeId": 285
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 83257,
-            "posicaoId": 5,
-            "clubeId": 277
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 92273,
-            "posicaoId": 6,
-            "clubeId": 293
-          },
-          {
-            "id": 37715,
-            "posicaoId": 3,
-            "clubeId": 266
-          },
-          {
-            "id": 96610,
-            "posicaoId": 4,
-            "clubeId": 283
-          },
-          {
-            "id": 104783,
-            "posicaoId": 4,
-            "clubeId": 265
-          },
-          {
-            "id": 91772,
-            "posicaoId": 3,
-            "clubeId": 265
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 91101,
-            "posicaoId": 1,
-            "clubeId": 265
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          }
-        ],
-        "reservas": [],
-        "capitaoId": 83257,
-        "reservaLuxoId": 107989
-      },
-      "3250219": {
-        "titulares": [
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 110668,
-            "posicaoId": 2,
-            "clubeId": 293
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          }
-        ],
-        "reservas": [
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 127871,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 113113,
-            "posicaoId": 2,
-            "clubeId": 293
-          },
-          {
-            "id": 110698,
-            "posicaoId": 1,
-            "clubeId": 293
-          },
-          {
-            "id": 90703,
-            "posicaoId": 4,
-            "clubeId": 287
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 127871
-      },
-      "3419812": {
-        "titulares": [
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 83528,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 107231,
-            "posicaoId": 4,
-            "clubeId": 263
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          },
-          {
-            "id": 117910,
-            "posicaoId": 4,
-            "clubeId": 264
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          },
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          }
-        ],
-        "reservas": [
-          {
-            "id": 98617,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 113690,
-            "posicaoId": 1,
-            "clubeId": 277
-          },
-          {
-            "id": 101960,
-            "posicaoId": 5,
-            "clubeId": 285
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          }
-        ],
-        "capitaoId": 63007,
-        "reservaLuxoId": 68685
-      },
-      "4997197": {
-        "titulares": [
-          {
-            "id": 101727,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 107231,
-            "posicaoId": 4,
-            "clubeId": 263
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          }
-        ],
-        "reservas": [
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 101960,
-            "posicaoId": 5,
-            "clubeId": 285
-          },
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          },
-          {
-            "id": 104118,
-            "posicaoId": 1,
-            "clubeId": 287
-          },
-          {
-            "id": 90703,
-            "posicaoId": 4,
-            "clubeId": 287
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 101960
-      },
-      "6742039": {
-        "titulares": [
-          {
-            "id": 127871,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 90031,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 98672,
-            "posicaoId": 4,
-            "clubeId": 266
-          },
-          {
-            "id": 102928,
-            "posicaoId": 5,
-            "clubeId": 266
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 37715,
-            "posicaoId": 3,
-            "clubeId": 266
-          },
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          },
-          {
-            "id": 92273,
-            "posicaoId": 6,
-            "clubeId": 293
-          },
-          {
-            "id": 110668,
-            "posicaoId": 2,
-            "clubeId": 293
-          },
-          {
-            "id": 96610,
-            "posicaoId": 4,
-            "clubeId": 283
-          },
-          {
-            "id": 89837,
-            "posicaoId": 4,
-            "clubeId": 266
-          },
-          {
-            "id": 130843,
-            "posicaoId": 3,
-            "clubeId": 293
-          }
-        ],
-        "reservas": [],
-        "capitaoId": 90031,
-        "reservaLuxoId": 90031
-      },
-      "13912942": {
-        "titulares": [
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 107554,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 72294,
-            "posicaoId": 1,
-            "clubeId": 282
-          },
-          {
-            "id": 92747,
-            "posicaoId": 6,
-            "clubeId": 282
-          },
-          {
-            "id": 105563,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 100842,
-            "posicaoId": 3,
-            "clubeId": 282
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          }
-        ],
-        "reservas": [
-          {
-            "id": 98909,
-            "posicaoId": 5,
-            "clubeId": 282
-          },
-          {
-            "id": 106708,
-            "posicaoId": 2,
-            "clubeId": 2305
-          },
-          {
-            "id": 123869,
-            "posicaoId": 3,
-            "clubeId": 293
-          },
-          {
-            "id": 97145,
-            "posicaoId": 4,
-            "clubeId": 284
-          },
-          {
-            "id": 99552,
-            "posicaoId": 1,
-            "clubeId": 262
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 98909
-      },
-      "15282074": {
-        "titulares": [
-          {
-            "id": 131967,
-            "posicaoId": 5,
-            "clubeId": 283
-          },
-          {
-            "id": 42500,
-            "posicaoId": 2,
-            "clubeId": 283
-          },
-          {
-            "id": 90768,
-            "posicaoId": 3,
-            "clubeId": 283
-          },
-          {
-            "id": 127273,
-            "posicaoId": 6,
-            "clubeId": 283
-          },
-          {
-            "id": 117404,
-            "posicaoId": 1,
-            "clubeId": 283
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 100742,
-            "posicaoId": 4,
-            "clubeId": 283
-          },
-          {
-            "id": 141160,
-            "posicaoId": 4,
-            "clubeId": 283
-          },
-          {
-            "id": 96610,
-            "posicaoId": 4,
-            "clubeId": 283
-          },
-          {
-            "id": 113158,
-            "posicaoId": 5,
-            "clubeId": 283
-          },
-          {
-            "id": 124912,
-            "posicaoId": 3,
-            "clubeId": 283
-          },
-          {
-            "id": 109401,
-            "posicaoId": 5,
-            "clubeId": 265
-          }
-        ],
-        "reservas": [],
-        "capitaoId": 96610,
-        "reservaLuxoId": 98484
-      },
-      "17382079": {
-        "titulares": [
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 84847,
-            "posicaoId": 3,
-            "clubeId": 277
-          },
-          {
-            "id": 116065,
-            "posicaoId": 2,
-            "clubeId": 267
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 37656,
-            "posicaoId": 1,
-            "clubeId": 266
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 94968,
-            "posicaoId": 2,
-            "clubeId": 280
-          },
-          {
-            "id": 101960,
-            "posicaoId": 5,
-            "clubeId": 285
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 42411,
-            "posicaoId": 6,
-            "clubeId": 277
-          }
-        ],
-        "reservas": [
-          {
-            "id": 91101,
-            "posicaoId": 1,
-            "clubeId": 265
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 83257,
-            "posicaoId": 5,
-            "clubeId": 277
-          },
-          {
-            "id": 87342,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 72460,
-            "posicaoId": 4,
-            "clubeId": 282
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 83257
-      },
-      "25278938": {
-        "titulares": [
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 107231,
-            "posicaoId": 4,
-            "clubeId": 263
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 105949,
-            "posicaoId": 1,
-            "clubeId": 285
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          }
-        ],
-        "reservas": [
-          {
-            "id": 97900,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          },
-          {
-            "id": 96870,
-            "posicaoId": 2,
-            "clubeId": 262
-          },
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 118844
-      },
-      "26079439": {
-        "titulares": [
-          {
-            "id": 106907,
-            "posicaoId": 6,
-            "clubeId": 287
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          },
-          {
-            "id": 91706,
-            "posicaoId": 2,
-            "clubeId": 284
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 105436,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          }
-        ],
-        "reservas": [
-          {
-            "id": 142004,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 101574,
-            "posicaoId": 1,
-            "clubeId": 264
-          },
-          {
-            "id": 87887,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          }
-        ],
-        "capitaoId": 94583,
-        "reservaLuxoId": 142004
-      },
-      "27772103": {
-        "titulares": [
-          {
-            "id": 87342,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 127871,
-            "posicaoId": 5,
-            "clubeId": 293
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          },
-          {
-            "id": 91706,
-            "posicaoId": 2,
-            "clubeId": 284
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 105563,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 94968,
-            "posicaoId": 2,
-            "clubeId": 280
-          },
-          {
-            "id": 125926,
-            "posicaoId": 4,
-            "clubeId": 293
-          },
-          {
-            "id": 130307,
-            "posicaoId": 3,
-            "clubeId": 284
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 124552,
-            "posicaoId": 4,
-            "clubeId": 267
-          }
-        ],
-        "reservas": [
-          {
-            "id": 123445,
-            "posicaoId": 3,
-            "clubeId": 293
-          },
-          {
-            "id": 78478,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 142004,
-            "posicaoId": 5,
-            "clubeId": 284
-          },
-          {
-            "id": 72493,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 87008,
-            "posicaoId": 1,
-            "clubeId": 267
-          }
-        ],
-        "capitaoId": 105563,
-        "reservaLuxoId": 142004
-      },
-      "47572160": {
-        "titulares": [
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 87863,
-            "posicaoId": 4,
-            "clubeId": 262
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          },
-          {
-            "id": 88393,
-            "posicaoId": 2,
-            "clubeId": 262
-          },
-          {
-            "id": 104084,
-            "posicaoId": 1,
-            "clubeId": 275
-          }
-        ],
-        "reservas": [
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 97899,
-            "posicaoId": 2,
-            "clubeId": 285
-          },
-          {
-            "id": 92182,
-            "posicaoId": 3,
-            "clubeId": 285
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 130209
-      },
-      "47653263": {
-        "titulares": [
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 37656,
-            "posicaoId": 1,
-            "clubeId": 266
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 117632,
-            "posicaoId": 4,
-            "clubeId": 264
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 78248,
-            "posicaoId": 3,
-            "clubeId": 264
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 87211,
-            "posicaoId": 6,
-            "clubeId": 285
-          },
-          {
-            "id": 118844,
-            "posicaoId": 5,
-            "clubeId": 264
-          }
-        ],
-        "reservas": [
-          {
-            "id": 100898,
-            "posicaoId": 2,
-            "clubeId": 263
-          },
-          {
-            "id": 141131,
-            "posicaoId": 3,
-            "clubeId": 282
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 98909,
-            "posicaoId": 5,
-            "clubeId": 282
-          },
-          {
-            "id": 124264,
-            "posicaoId": 1,
-            "clubeId": 285
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 98909
-      },
-      "49288650": {
-        "titulares": [
-          {
-            "id": 97867,
-            "posicaoId": 3,
-            "clubeId": 262
-          },
-          {
-            "id": 63007,
-            "posicaoId": 4,
-            "clubeId": 277
-          },
-          {
-            "id": 105531,
-            "posicaoId": 2,
-            "clubeId": 264
-          },
-          {
-            "id": 98873,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 130209,
-            "posicaoId": 5,
-            "clubeId": 287
-          },
-          {
-            "id": 94583,
-            "posicaoId": 5,
-            "clubeId": 262
-          },
-          {
-            "id": 107231,
-            "posicaoId": 4,
-            "clubeId": 263
-          },
-          {
-            "id": 88963,
-            "posicaoId": 6,
-            "clubeId": 262
-          },
-          {
-            "id": 68685,
-            "posicaoId": 4,
-            "clubeId": 285
-          },
-          {
-            "id": 141131,
-            "posicaoId": 3,
-            "clubeId": 282
-          },
-          {
-            "id": 107093,
-            "posicaoId": 2,
-            "clubeId": 265
-          },
-          {
-            "id": 71631,
-            "posicaoId": 1,
-            "clubeId": 284
-          }
-        ],
-        "reservas": [
-          {
-            "id": 98909,
-            "posicaoId": 5,
-            "clubeId": 282
-          },
-          {
-            "id": 94514,
-            "posicaoId": 3,
-            "clubeId": 2305
-          },
-          {
-            "id": 101574,
-            "posicaoId": 1,
-            "clubeId": 264
-          },
-          {
-            "id": 77510,
-            "posicaoId": 4,
-            "clubeId": 282
-          },
-          {
-            "id": 96591,
-            "posicaoId": 2,
-            "clubeId": 282
-          }
-        ],
-        "capitaoId": 98873,
-        "reservaLuxoId": 98909
-      }
-    }
-  },
-  "parciais": {
-    "rodada": 37,
-    "atualizadoEm": "2026-11-30T11:08:40.458Z",
-    "porTime": {
-      "90277": 67.86,
-      "309735": 75.51,
-      "423154": 116.26,
-      "487118": 90.96,
-      "753775": 93.86,
-      "1067774": 78.21,
-      "2963331": 68.5,
-      "3250219": 88.76,
-      "3419812": 123.06,
-      "4997197": 86.56,
-      "6742039": 25.4,
-      "13912942": 76.94,
-      "15282074": 7.4,
-      "17382079": 92.11,
-      "25278938": 89.46,
-      "26079439": 86.26,
-      "27772103": 71.76,
-      "47572160": 92.36,
-      "47653263": 94.8,
-      "49288650": 88.56
-    }
-  },
+  "escalacoes": null,
+  "parciais": null,
   "pontuacoes": {
     "90277": {
       "20": 112.75,
@@ -2164,7 +353,8 @@
       "33": 94.41,
       "34": 82.15,
       "35": 61.44,
-      "36": 80.66
+      "36": 80.66,
+      "37": 67.86
     },
     "309735": {
       "20": 127.41,
@@ -2183,7 +373,8 @@
       "33": 81.51,
       "34": 117.4,
       "35": 76.12,
-      "36": 54.67
+      "36": 54.67,
+      "37": 75.51
     },
     "423154": {
       "20": 116.51,
@@ -2202,7 +393,8 @@
       "33": 87.91,
       "34": 113.05,
       "35": 44.94,
-      "36": 57.08
+      "36": 57.08,
+      "37": 116.26
     },
     "487118": {
       "20": 104.11,
@@ -2221,7 +413,8 @@
       "33": 104.91,
       "34": 111.4,
       "35": 57.34,
-      "36": 81.01
+      "36": 81.01,
+      "37": 90.96
     },
     "753775": {
       "20": 107.41,
@@ -2240,7 +433,8 @@
       "33": 60.01,
       "34": 111.05,
       "35": 64.54,
-      "36": 80.26
+      "36": 80.26,
+      "37": 93.86
     },
     "1067774": {
       "20": 86.65,
@@ -2259,7 +453,8 @@
       "33": 88.81,
       "34": 129.17,
       "35": 93.24,
-      "36": 65.86
+      "36": 65.86,
+      "37": 78.21
     },
     "2963331": {
       "20": 92.46,
@@ -2278,7 +473,8 @@
       "33": 83.61,
       "34": 128.6,
       "35": 60.52,
-      "36": 44.94
+      "36": 44.94,
+      "37": 68.5
     },
     "3250219": {
       "20": 108.01,
@@ -2297,7 +493,8 @@
       "33": 84.21,
       "34": 95.2,
       "35": 86.99,
-      "36": 64.86
+      "36": 64.86,
+      "37": 88.76
     },
     "3419812": {
       "20": 112.61,
@@ -2316,7 +513,8 @@
       "33": 95.71,
       "34": 80.15,
       "35": 64.44,
-      "36": 55.63
+      "36": 55.63,
+      "37": 123.06
     },
     "4997197": {
       "20": 123.01,
@@ -2335,7 +533,8 @@
       "33": 96.42,
       "34": 115.7,
       "35": 75.19,
-      "36": 95.76
+      "36": 95.76,
+      "37": 86.56
     },
     "6742039": {
       "20": 124.61,
@@ -2354,7 +553,8 @@
       "33": 77.41,
       "34": 123.35,
       "35": 73.65,
-      "36": 72.24
+      "36": 72.24,
+      "37": 25.4
     },
     "13912942": {
       "20": 74.05,
@@ -2373,7 +573,8 @@
       "33": 74.86,
       "34": 112.45,
       "35": 65.74,
-      "36": 69.28
+      "36": 69.28,
+      "37": 76.94
     },
     "15282074": {
       "20": 72.61,
@@ -2392,7 +593,8 @@
       "33": 57.87,
       "34": 64.67,
       "35": 45.64,
-      "36": 52.96
+      "36": 52.96,
+      "37": 7.4
     },
     "17382079": {
       "20": 100.31,
@@ -2411,7 +613,8 @@
       "33": 77.41,
       "34": 112.2,
       "35": 72.79,
-      "36": 78.84
+      "36": 78.84,
+      "37": 92.11
     },
     "25278938": {
       "20": 93.36,
@@ -2430,7 +633,8 @@
       "33": 93.51,
       "34": 115.3,
       "35": 55.39,
-      "36": 72.88
+      "36": 72.88,
+      "37": 90.66
     },
     "26079439": {
       "20": 114.55,
@@ -2449,7 +653,8 @@
       "33": 60.51,
       "34": 98.4,
       "35": 91.75,
-      "36": 73.94
+      "36": 73.94,
+      "37": 86.26
     },
     "27772103": {
       "20": 101.31,
@@ -2468,7 +673,8 @@
       "33": 81.51,
       "34": 115.79,
       "35": 78.12,
-      "36": 78.67
+      "36": 78.67,
+      "37": 71.76
     },
     "47572160": {
       "20": 97.61,
@@ -2487,7 +693,8 @@
       "33": 92.91,
       "34": 108.3,
       "35": 69.19,
-      "36": 73.56
+      "36": 73.56,
+      "37": 96.96
     },
     "47653263": {
       "20": 103.81,
@@ -2506,7 +713,8 @@
       "33": 87.41,
       "34": 105.2,
       "35": 73.94,
-      "36": 71.61
+      "36": 71.61,
+      "37": 94.8
     },
     "49288650": {
       "20": 103.51,
@@ -2525,7 +733,8 @@
       "33": 82.91,
       "34": 95.8,
       "35": 68.92,
-      "36": 70.91
+      "36": 70.91,
+      "37": 88.56
     }
   },
   "rodadas": [
@@ -4843,7 +3052,7 @@
     },
     {
       "rodada": 37,
-      "fechada": false,
+      "fechada": true,
       "confrontos": [
         {
           "casaClubeId": 315,
@@ -4854,9 +3063,9 @@
           "valida": false,
           "placarCasa": 3,
           "placarFora": 0,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 86.26,
+          "pontosFora": 75.51,
+          "resultado": "casa"
         },
         {
           "casaClubeId": 276,
@@ -4867,9 +3076,9 @@
           "valida": false,
           "placarCasa": 3,
           "placarFora": 1,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 123.06,
+          "pontosFora": 88.56,
+          "resultado": "casa"
         },
         {
           "casaClubeId": 266,
@@ -4880,9 +3089,9 @@
           "valida": false,
           "placarCasa": 0,
           "placarFora": 1,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 67.86,
+          "pontosFora": 93.86,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 263,
@@ -4893,9 +3102,9 @@
           "valida": true,
           "placarCasa": 1,
           "placarFora": 2,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 90.66,
+          "pontosFora": 94.8,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 294,
@@ -4906,9 +3115,9 @@
           "valida": true,
           "placarCasa": 2,
           "placarFora": 2,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 25.4,
+          "pontosFora": 116.26,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 287,
@@ -4919,9 +3128,9 @@
           "valida": true,
           "placarCasa": 2,
           "placarFora": 3,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 68.5,
+          "pontosFora": 86.56,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 264,
@@ -4932,9 +3141,9 @@
           "valida": true,
           "placarCasa": 3,
           "placarFora": 1,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 71.76,
+          "pontosFora": 76.94,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 2305,
@@ -4945,9 +3154,9 @@
           "valida": true,
           "placarCasa": 3,
           "placarFora": 0,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 90.96,
+          "pontosFora": 92.11,
+          "resultado": "empate"
         },
         {
           "casaClubeId": 285,
@@ -4958,9 +3167,9 @@
           "valida": true,
           "placarCasa": 1,
           "placarFora": 0,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 7.4,
+          "pontosFora": 96.96,
+          "resultado": "fora"
         },
         {
           "casaClubeId": 282,
@@ -4971,9 +3180,9 @@
           "valida": true,
           "placarCasa": 0,
           "placarFora": 2,
-          "pontosCasa": null,
-          "pontosFora": null,
-          "resultado": null
+          "pontosCasa": 78.21,
+          "pontosFora": 88.76,
+          "resultado": "fora"
         }
       ]
     },
@@ -5118,194 +3327,194 @@
     {
       "pos": 1,
       "timeId": 47572160,
-      "pg": 37,
-      "pgBruto": 37,
+      "pg": 40,
+      "pgBruto": 40,
       "penalidade": 0,
-      "j": 17,
-      "v": 12,
+      "j": 18,
+      "v": 13,
       "e": 1,
       "d": 4,
-      "pgTurno": 1605.02
+      "pgTurno": 1701.98
     },
     {
       "pos": 2,
       "timeId": 487118,
-      "pg": 35,
-      "pgBruto": 35,
+      "pg": 36,
+      "pgBruto": 36,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 11,
-      "e": 2,
+      "e": 3,
       "d": 4,
-      "pgTurno": 1625.07
+      "pgTurno": 1716.03
     },
     {
       "pos": 3,
       "timeId": 4997197,
-      "pg": 33,
-      "pgBruto": 33,
+      "pg": 36,
+      "pgBruto": 36,
       "penalidade": 0,
-      "j": 17,
-      "v": 10,
+      "j": 18,
+      "v": 11,
       "e": 3,
       "d": 4,
-      "pgTurno": 1532.45
+      "pgTurno": 1619.01
     },
     {
       "pos": 4,
       "timeId": 17382079,
-      "pg": 32,
-      "pgBruto": 32,
+      "pg": 33,
+      "pgBruto": 33,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 10,
-      "e": 2,
+      "e": 3,
       "d": 5,
-      "pgTurno": 1532.09
+      "pgTurno": 1624.2
     },
     {
       "pos": 5,
+      "timeId": 753775,
+      "pg": 31,
+      "pgBruto": 31,
+      "penalidade": 0,
+      "j": 18,
+      "v": 10,
+      "e": 1,
+      "d": 7,
+      "pgTurno": 1658.39
+    },
+    {
+      "pos": 6,
+      "timeId": 423154,
+      "pg": 30,
+      "pgBruto": 30,
+      "penalidade": 0,
+      "j": 18,
+      "v": 9,
+      "e": 3,
+      "d": 6,
+      "pgTurno": 1530.29
+    },
+    {
+      "pos": 7,
       "timeId": 25278938,
       "pg": 29,
       "pgBruto": 29,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 9,
       "e": 2,
-      "d": 6,
-      "pgTurno": 1521.23
+      "d": 7,
+      "pgTurno": 1611.89
     },
     {
-      "pos": 6,
-      "timeId": 753775,
+      "pos": 8,
+      "timeId": 3250219,
+      "pg": 29,
+      "pgBruto": 29,
+      "penalidade": 0,
+      "j": 18,
+      "v": 9,
+      "e": 2,
+      "d": 7,
+      "pgTurno": 1591.32
+    },
+    {
+      "pos": 9,
+      "timeId": 13912942,
       "pg": 28,
       "pgBruto": 28,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 9,
       "e": 1,
-      "d": 7,
-      "pgTurno": 1564.53
+      "d": 8,
+      "pgTurno": 1536.84
     },
     {
-      "pos": 7,
+      "pos": 10,
       "timeId": 2963331,
       "pg": 28,
       "pgBruto": 28,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 9,
       "e": 1,
-      "d": 7,
-      "pgTurno": 1429.52
-    },
-    {
-      "pos": 8,
-      "timeId": 423154,
-      "pg": 27,
-      "pgBruto": 27,
-      "penalidade": 0,
-      "j": 17,
-      "v": 8,
-      "e": 3,
-      "d": 6,
-      "pgTurno": 1414.03
-    },
-    {
-      "pos": 9,
-      "timeId": 3250219,
-      "pg": 26,
-      "pgBruto": 26,
-      "penalidade": 0,
-      "j": 17,
-      "v": 8,
-      "e": 2,
-      "d": 7,
-      "pgTurno": 1502.56
-    },
-    {
-      "pos": 10,
-      "timeId": 13912942,
-      "pg": 25,
-      "pgBruto": 25,
-      "penalidade": 0,
-      "j": 17,
-      "v": 8,
-      "e": 1,
       "d": 8,
-      "pgTurno": 1459.9
+      "pgTurno": 1498.02
     },
     {
       "pos": 11,
+      "timeId": 3419812,
+      "pg": 24,
+      "pgBruto": 24,
+      "penalidade": 0,
+      "j": 18,
+      "v": 8,
+      "e": 0,
+      "d": 10,
+      "pgTurno": 1539.3
+    },
+    {
+      "pos": 12,
       "timeId": 49288650,
       "pg": 23,
       "pgBruto": 23,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 7,
       "e": 2,
-      "d": 8,
-      "pgTurno": 1533.08
+      "d": 9,
+      "pgTurno": 1621.64
     },
     {
-      "pos": 12,
+      "pos": 13,
+      "timeId": 26079439,
+      "pg": 23,
+      "pgBruto": 23,
+      "penalidade": 0,
+      "j": 18,
+      "v": 7,
+      "e": 2,
+      "d": 9,
+      "pgTurno": 1584.64
+    },
+    {
+      "pos": 14,
+      "timeId": 47653263,
+      "pg": 22,
+      "pgBruto": 22,
+      "penalidade": 0,
+      "j": 18,
+      "v": 7,
+      "e": 1,
+      "d": 10,
+      "pgTurno": 1603.02
+    },
+    {
+      "pos": 15,
       "timeId": 90277,
       "pg": 21,
       "pgBruto": 21,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 6,
       "e": 3,
-      "d": 8,
-      "pgTurno": 1432.04
+      "d": 9,
+      "pgTurno": 1499.9
     },
     {
-      "pos": 13,
-      "timeId": 3419812,
-      "pg": 21,
-      "pgBruto": 21,
-      "penalidade": 0,
-      "j": 17,
-      "v": 7,
-      "e": 0,
-      "d": 10,
-      "pgTurno": 1416.24
-    },
-    {
-      "pos": 14,
+      "pos": 16,
       "timeId": 6742039,
       "pg": 20,
       "pgBruto": 20,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 6,
       "e": 2,
-      "d": 9,
-      "pgTurno": 1517.32
-    },
-    {
-      "pos": 15,
-      "timeId": 26079439,
-      "pg": 20,
-      "pgBruto": 20,
-      "penalidade": 0,
-      "j": 17,
-      "v": 6,
-      "e": 2,
-      "d": 9,
-      "pgTurno": 1498.38
-    },
-    {
-      "pos": 16,
-      "timeId": 47653263,
-      "pg": 19,
-      "pgBruto": 19,
-      "penalidade": 0,
-      "j": 17,
-      "v": 6,
-      "e": 1,
       "d": 10,
-      "pgTurno": 1508.22
+      "pgTurno": 1542.72
     },
     {
       "pos": 17,
@@ -5313,11 +3522,11 @@
       "pg": 19,
       "pgBruto": 19,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 6,
       "e": 1,
-      "d": 10,
-      "pgTurno": 1204.15
+      "d": 11,
+      "pgTurno": 1211.55
     },
     {
       "pos": 18,
@@ -5325,11 +3534,11 @@
       "pg": 18,
       "pgBruto": 18,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 5,
       "e": 3,
-      "d": 9,
-      "pgTurno": 1382.71
+      "d": 10,
+      "pgTurno": 1454.47
     },
     {
       "pos": 19,
@@ -5337,11 +3546,11 @@
       "pg": 18,
       "pgBruto": 18,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 6,
       "e": 0,
-      "d": 11,
-      "pgTurno": 1360.81
+      "d": 12,
+      "pgTurno": 1439.02
     },
     {
       "pos": 20,
@@ -5349,11 +3558,11 @@
       "pg": 14,
       "pgBruto": 14,
       "penalidade": 0,
-      "j": 17,
+      "j": 18,
       "v": 4,
       "e": 2,
-      "d": 11,
-      "pgTurno": 1343.77
+      "d": 12,
+      "pgTurno": 1419.28
     }
   ]
 }

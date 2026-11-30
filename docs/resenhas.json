@@ -800,34 +800,41 @@
   "geradaEm": "2026-11-24T19:05:00Z"
  },
  {
-  "id": "andamento-rodada-37",
+  "id": "rodada-37",
   "rodada": 37,
-  "aoVivo": true,
-  "rotulo": "Rodada 37 · andamento",
-  "titulo": "RETA FINAL da rodada 37: Madalena dispara pra 40, Kaempfs e Baade empatam nos pontos e o Tricolor leva a degola da rodada",
+  "titulo": "Madalena crava o título com uma rodada de sobra, Kaempfs e pietro empatam no fio e o HORST BRAUN fecha com 7,40 na rodada 37",
   "blocos": [
    {
-    "icone": "🏁",
-    "titulo": "Dez jogos no bolso, mercado ainda de olho aberto",
-    "texto": "Os dez confrontos da rodada 37 já têm o jogo real encerrado, mas aqui quem decide é o escalado, não o placar do campo. Então vale repetir o aviso de sempre: pontuação parcial é retrato do momento, não sentença, e ainda pode virar até o mercado fechar de vez pra valer."
+    "icone": "🏆",
+    "titulo": "Cartoleiro da rodada",
+    "texto": "A melhor pontuação da rodada 37 foi do Corticeira's Farm FC, que fechou com 123,06 e passou por cima do Resina Club, que fez 88,56. Foi a única pontuação acima de 120 da liga inteira. Com a vitória, o Corticeira's chega aos 24 pontos corridos e sobe duas posições, da 13ª para a 11ª."
+   },
+   {
+    "icone": "🤡",
+    "titulo": "Vexame da rodada",
+    "texto": "O HORST BRAUN teve a menor pontuação da rodada, 7,40, e perdeu pro Madalena Club, que fez 96,96. Mas a maior sova em diferença foi a do Tricolor Lvfc, que marcou 25,40 e foi atropelado pelo Berwinha FC por 116,26, uma diferença de 90,86 pontos, a maior da liga. O Berwinha, aliás, foi a segunda melhor pontuação da rodada e sobe da 8ª para a 6ª posição, com 30 pontos."
+   },
+   {
+    "icone": "🔥",
+    "titulo": "Jogo da rodada",
+    "texto": "O duelo mais apertado da rodada 37 foi também o do pelotão de cima: Kaempfs F.C. 90,96 contra 92,11 do pietro filho, diferença de 1,15, dentro da regra que transforma o resultado em empate. Cada um fica com 1 ponto. O Kaempfs chega aos 36 e o pietro aos 33, e o empate fez a diferença do Kaempfs pro líder ficar em 4 pontos."
    },
    {
     "icone": "👑",
-    "titulo": "Madalena abre vantagem, Kaempfs e Baade empatam nos pontos",
-    "texto": "Se a rodada travasse agora, o líder Madalena Club cravaria 92,4 pontos contra o HORST BRAUN e chegaria a 40 na tabela, abrindo 4 de vantagem lá na frente. Atrás, o vice Kaempfs F.C. só empataria com o pietro filho, 91,0 a 92,1, diferença de 1,1 dentro da regra do empate, e somaria 36. O Baade FC também bateria o SampaMissiones FC e iria aos mesmos 36, empate técnico que só se resolve no desempate de PG do turno, favorável ao Kaempfs."
+    "titulo": "Sobe e desce da tabela",
+    "texto": "O Madalena Club venceu o HORST BRAUN por 96,96 a 7,40 e chegou aos 40 pontos. Como o segundo colocado só pode chegar a 39 na rodada 38, o título já é matemático: o Madalena é campeão do 2º turno com uma rodada de sobra. Atrás, Kaempfs F.C. e Baade FC empatam com 36 pontos. O Kaempfs fica com a segunda posição pelo desempate de PG do turno, 1716,03 contra 1619,01. O pietro filho segue em quarto, com 33, e o Império da Caipira sobe da 6ª para a 5ª, com 31, depois de vencer o Gaudérios FC por 93,86 a 67,86. Quem desceu foi o Parizi 01, que perdeu pro Barão por 94,80 a 90,66 e caiu da 5ª para a 7ª, com 29."
    },
    {
-    "icone": "😱",
-    "titulo": "Império sobe, Tricolor e HORST BRAUN sofrem feio nos pontos",
-    "texto": "O Império da Caipira está liquidando o Gaudérios FC por 93,9 a 67,9 e, se isso se confirmar, sobe pro quinto lugar da tabela. Do outro lado, o Tricolor Lvfc empatou o próprio jogo real em 2 a 2 com o Berwinha FC, mas nos pontos é outra história: 25,4 a 116,3, a maior degola da rodada. O HORST BRAUN venceu o jogo real por 1 a 0 contra o Madalena, só que no Cartola é atropelado, 7,4 a 92,4, prova de que escalação boa não combina com o resultado do campo."
+    "icone": "📉",
+    "titulo": "Quem ficou pelo caminho",
+    "texto": "O SampaMissiones FC perdeu pro Baade FC por 86,56 a 68,50 e despencou da 7ª para a 10ª posição, com 28 pontos. O Gaudérios FC também sentiu, caindo da 12ª para a 15ª, com 21. E o Urachfc, que perdeu pro Alemonstro FBPA por 86,26 a 75,51, continua na lanterna com 14 pontos."
    },
    {
     "icone": "🔮",
-    "titulo": "Ainda dá tempo de virar",
-    "texto": "Com os dez jogos reais encerrados, o que resta é a escalação terminar de pontuar: zagueiro que ainda entra em campo pode virar esse quadro de ponta a ponta antes do fechamento. O Zé não sai da transmissão até o mercado fechar de vez."
+    "titulo": "Espiada na próxima rodada",
+    "texto": "A rodada 38 é a última da temporada e todos os jogos acontecem juntos, na quarta-feira, dia 02/12, às 21h30. O título já tem dono, mas ainda tem muita coisa em jogo: Madalena Club encara o Gaudérios FC, Kidiabense FC recebe o Kaempfs F.C. e o Baade FC enfrenta o Parizi 01, com a segunda posição na mesa. Mais embaixo, o Império da Caipira (5º) e o Berwinha FC (6º) brigam pelas últimas posições premiadas, e o Urachfc recebe o Tricolor Lvfc na briga pra sair do fundo."
    }
   ],
-  "geradaEm": "2026-11-30T02:10:00Z",
-  "estado": {"mercado":2,"jogosIniciados":10,"assinaturaParciais":"1067774:78.2|13912942:76.9|15282074:7.4|17382079:92.1|25278938:89.5|26079439:86.3|27772103:71.8|2963331:68.5|309735:75.5|3250219:88.8|3419812:123.1|423154:116.3|47572160:92.4|47653263:94.8|487118:91.0|49288650:88.6|4997197:86.6|6742039:25.4|753775:93.9|90277:67.9"}
+  "geradaEm": "2026-11-30T22:06:57Z"
  }
 ]
