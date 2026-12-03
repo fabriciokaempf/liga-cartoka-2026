@@ -836,5 +836,36 @@
    }
   ],
   "geradaEm": "2026-11-30T22:06:57Z"
+ },
+ {
+  "id": "andamento-rodada-38",
+  "rodada": 38,
+  "aoVivo": true,
+  "rotulo": "Rodada 38 · andamento",
+  "titulo": "Urachfc estoura os parciais mas já é lanterna matemática, Kaempfs segue na frente do vice e Império perde a própria vaga do G-5 na última rodada do ano",
+  "blocos": [
+   {
+    "icone": "🏁",
+    "titulo": "Último apito do ano",
+    "texto": "Fechou o jogo real dos dez confrontos da rodada 38, a última da temporada, mas o Cartola ainda não bateu o martelo na pontuação oficial. Por enquanto só temos parciais, e eles ainda podem virar até o fechamento sair de verdade. Senta e aguenta, porque essa reta final promete."
+   },
+   {
+    "icone": "🥈",
+    "titulo": "Vice-campeonato ainda encaminhado pro Kaempfs",
+    "texto": "O Kaempfs F.C. (2º, 36 pontos) está na frente do Kidiabense FC nos parciais, 82,16 a 69,36. O Baade FC (3º, também 36) aparece na frente do Parizi 01, só que no fio da navalha: 79,46 a 77,06, diferença de 2,40. Se os dois seguirem vencendo, o empate em pontos se repete e o desempate continua favorecendo o Kaempfs, que folga mais de 90 pontos de PG turno (1716,03 a 1619,01) sobre o Baade."
+   },
+   {
+    "icone": "💰",
+    "titulo": "A vaga do quinto prêmio escapando dos dois favoritos",
+    "texto": "O Império da Caipira (5º, 31 pontos) está perdendo o próprio jogo nos parciais pro HORST BRAUN, dono da melhor pontuação da rodada até agora: 99,95 a 78,76. O Berwinha FC (6º, 30 pontos) também está atrás no seu confronto, 84,38 a 63,56 pro Alemonstro FBPA. Se os parciais aguentarem assim, nenhum dos dois ganha ponto e a diferença de 1 ponto entre eles pela última vaga da premiação segue intacta, mas é rodada final, dá pra virar até o apito oficial soar."
+   },
+   {
+    "icone": "🚿",
+    "titulo": "Urachfc estoura o parcial, mas a lanterna já é dele",
+    "texto": "No quesito zebra, o Urachfc dá um show nos parciais, 92,48 a 36,72 em cima do Tricolor Lvfc, a maior goleada em pontos de toda a rodada. Só que não muda nada: com 14 pontos corridos e só esta rodada restando, o Urachfc não alcança nem o 18º lugar mesmo vencendo, e fecha o returno isolado na lanterna, matematicamente. Prêmio de consolação: pelo menos sai de campo com a cabeça erguida."
+   }
+  ],
+  "geradaEm": "2026-12-03T14:39:03Z",
+  "estado": {"mercado":2,"jogosIniciados":10,"assinaturaParciais":"1067774:93.6|13912942:69.4|15282074:100.0|17382079:78.3|25278938:77.1|26079439:84.4|27772103:89.3|2963331:55.6|309735:92.5|3250219:82.6|3419812:72.9|423154:63.6|47572160:71.1|47653263:86.0|487118:82.2|49288650:93.7|4997197:79.5|6742039:36.7|753775:78.8|90277:75.6"}
  }
 ]
