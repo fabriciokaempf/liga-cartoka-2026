@@ -838,34 +838,41 @@
   "geradaEm": "2026-11-30T22:06:57Z"
  },
  {
-  "id": "andamento-rodada-38",
+  "id": "rodada-38",
   "rodada": 38,
-  "aoVivo": true,
-  "rotulo": "Rodada 38 · andamento",
-  "titulo": "Urachfc estoura os parciais mas já é lanterna matemática, Kaempfs segue na frente do vice e Império perde a própria vaga do G-5 na última rodada do ano",
+  "titulo": "Fim de turno: Madalena campeão, Kaempfs vice, pietro toma o terceiro lugar e Parizi arranca a última vaga premiada",
   "blocos": [
    {
-    "icone": "🏁",
-    "titulo": "Último apito do ano",
-    "texto": "Fechou o jogo real dos dez confrontos da rodada 38, a última da temporada, mas o Cartola ainda não bateu o martelo na pontuação oficial. Por enquanto só temos parciais, e eles ainda podem virar até o fechamento sair de verdade. Senta e aguenta, porque essa reta final promete."
+    "icone": "🏆",
+    "titulo": "Os cinco premiados",
+    "texto": "Acabou, e agora é oficial. 1º Madalena Club, 40 pontos. 2º Kaempfs F.C., 39. 3º pietro filho, 36. 4º Baade FC, 36, atrás do pietro no PG do turno (1702,48 contra 1698,47). 5º Parizi 01, 32, na frente do Brocador do Bonja também no PG do turno (1694,00 contra 1673,93). O Madalena perdeu a última pro Gaudérios FC, 75,58 a 71,11, e levantou a taça do mesmo jeito, com 13 vitórias no turno."
    },
    {
-    "icone": "🥈",
-    "titulo": "Vice-campeonato ainda encaminhado pro Kaempfs",
-    "texto": "O Kaempfs F.C. (2º, 36 pontos) está na frente do Kidiabense FC nos parciais, 82,16 a 69,36. O Baade FC (3º, também 36) aparece na frente do Parizi 01, só que no fio da navalha: 79,46 a 77,06, diferença de 2,40. Se os dois seguirem vencendo, o empate em pontos se repete e o desempate continua favorecendo o Kaempfs, que folga mais de 90 pontos de PG turno (1716,03 a 1619,01) sobre o Baade."
+    "icone": "🔄",
+    "titulo": "A virada que bagunçou o pódio",
+    "texto": "Eu avisei que o Baade estava no fio da navalha, e a navalha cortou. Na parcial ele vencia o Parizi 01, mas o oficial saiu 79,46 a 82,11, vitória do Parizi por 2,65. Com isso o Baade caiu pro 4º lugar, o pietro filho, que bateu o Corticeira's Farm FC por 78,28 a 72,86, subiu pro 3º, e o Parizi pulou da 7ª pra 5ª posição. O Império da Caipira, que começou a rodada em 5º, perdeu pro HORST BRAUN por 99,95 a 84,46 e terminou em 7º."
    },
    {
-    "icone": "💰",
-    "titulo": "A vaga do quinto prêmio escapando dos dois favoritos",
-    "texto": "O Império da Caipira (5º, 31 pontos) está perdendo o próprio jogo nos parciais pro HORST BRAUN, dono da melhor pontuação da rodada até agora: 99,95 a 78,76. O Berwinha FC (6º, 30 pontos) também está atrás no seu confronto, 84,38 a 63,56 pro Alemonstro FBPA. Se os parciais aguentarem assim, nenhum dos dois ganha ponto e a diferença de 1 ponto entre eles pela última vaga da premiação segue intacta, mas é rodada final, dá pra virar até o apito oficial soar."
+    "icone": "🎯",
+    "titulo": "Cartoleiro e vexame da última rodada",
+    "texto": "Quem diria: o HORST BRAUN, dono dos 7,40 da rodada passada, fez a melhor pontuação da rodada 38, 99,95. Redenção na última página. O vexame ficou com o Tricolor Lvfc, 36,72, atropelado pelo Urachfc por 92,48, a maior diferença da rodada, 55,76 pontos. O Kaempfs F.C. fechou vencendo o Kidiabense FC por 87,21 a 69,36."
    },
    {
-    "icone": "🚿",
-    "titulo": "Urachfc estoura o parcial, mas a lanterna já é dele",
-    "texto": "No quesito zebra, o Urachfc dá um show nos parciais, 92,48 a 36,72 em cima do Tricolor Lvfc, a maior goleada em pontos de toda a rodada. Só que não muda nada: com 14 pontos corridos e só esta rodada restando, o Urachfc não alcança nem o 18º lugar mesmo vencendo, e fecha o returno isolado na lanterna, matematicamente. Prêmio de consolação: pelo menos sai de campo com a cabeça erguida."
+    "icone": "💣",
+    "titulo": "Troféus do Zé: os extremos do turno",
+    "texto": "Maior mitada: Resina Club, 138,67 na rodada 24. Menor pontuação: HORST BRAUN, 7,40 na rodada 37. Maior sova: Berwinha FC 116,26 a 25,40 em cima do Tricolor Lvfc, 90,86 de diferença, também na 37."
+   },
+   {
+    "icone": "🪡",
+    "titulo": "Troféus do Zé: detalhes que ficam",
+    "texto": "Jogo mais apertado: Madalena Club 100,36 a 100,34 contra o Kaempfs F.C. na rodada 29, 0,02 de diferença e empate pela regra. Maior sequência de vitórias: Kidiabense FC, 6 seguidas. Maior PG do turno: Kaempfs F.C., 1803,24. E o troféu lanterna vai pro Urachfc, com 17 pontos, que pelo menos se despediu vencendo."
+   },
+   {
+    "icone": "🤝",
+    "titulo": "Até a próxima",
+    "texto": "Foram 19 rodadas de mitada, sofrimento, empate no detalhe e resenha no grupo. Parabéns ao campeão, aos premiados e a todo mundo que escalou até o fim. O Zé desliga o microfone, mas guarda os prints."
    }
   ],
-  "geradaEm": "2026-12-03T14:39:03Z",
-  "estado": {"mercado":2,"jogosIniciados":10,"assinaturaParciais":"1067774:93.6|13912942:69.4|15282074:100.0|17382079:78.3|25278938:77.1|26079439:84.4|27772103:89.3|2963331:55.6|309735:92.5|3250219:82.6|3419812:72.9|423154:63.6|47572160:71.1|47653263:86.0|487118:82.2|49288650:93.7|4997197:79.5|6742039:36.7|753775:78.8|90277:75.6"}
+  "geradaEm": "2026-12-04T10:59:12Z"
  }
 ]
